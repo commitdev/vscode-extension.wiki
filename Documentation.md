@@ -22,7 +22,8 @@ TBD
 TBD
 
 ## Contributors
-Beier Cai
-Bill Monkman
-Daman Dhillon
+
+* Beier Cai
+* Bill Monkman
+* Daman Dhillon
 
