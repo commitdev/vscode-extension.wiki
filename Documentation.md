@@ -21,6 +21,14 @@ TBD
 ## Upcoming Features
 TBD
 
+## Resources
+
+- [Git API](https://github.com/microsoft/vscode/tree/main/extensions/git)
+- [VS Code Extension API](https://code.visualstudio.com/api)
+- [VS Code Webview API](https://code.visualstudio.com/api/extension-guides/webview)
+- [Commit GraphQL API](https://app.commit.dev/api/graphql)
+- [VS Code Language Server Extension Guide](https://code.visualstudio.com/api/language-extensions/language-server-extension-guide)
+
 ## Contributors
 
 * Beier Cai
