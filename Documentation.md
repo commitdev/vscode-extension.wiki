@@ -25,6 +25,7 @@ TBD
 - Ability to pull public GitHub repositories for authenticated user
 - Ability to link a given repository to commit a project, which includes adding a repo URL to commit the Project
 - Ability to get a list of Collaborators on a given public repository
+- Ability to get code percentage
 
 ## Resources
 
