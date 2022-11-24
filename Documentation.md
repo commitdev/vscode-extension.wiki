@@ -16,10 +16,15 @@ This is a VS Code extension that will be distributed internally to Commit Develo
 TBD
 
 ## Current Features
-TBD
+- Connect to Commit API
+  - Ability to add updates to the projects
+  - Ability to subscribe to events
+- Connect with GitHub Account
 
 ## Upcoming Features
-TBD
+- Ability to pull public GitHub repositories for authenticated user
+- Ability to link a given repository to commit a project, which includes adding a repo URL to commit the Project
+- Ability to get a list of Collaborators on a given public repository
 
 ## Resources
 
@@ -28,6 +33,8 @@ TBD
 - [VS Code Webview API](https://code.visualstudio.com/api/extension-guides/webview)
 - [Commit GraphQL API](https://app.commit.dev/api/graphql)
 - [VS Code Language Server Extension Guide](https://code.visualstudio.com/api/language-extensions/language-server-extension-guide)
+- [GitHub OAuth App](https://docs.github.com/en/developers/apps/building-oauth-apps/creating-an-oauth-app)
+- [GitHub Rest API](https://docs.github.com/en/rest)
 
 ## Contributors
 
